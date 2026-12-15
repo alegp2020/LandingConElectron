@@ -70,7 +70,7 @@ nav li a:hover {
 
 .hero {
   margin: auto;
-  padding: 64px 0 80px;
+  padding: 64px 24px 80px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
