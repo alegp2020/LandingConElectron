@@ -4,18 +4,41 @@
 }
 
 :root {
-  --principal: #173b4d;
-  --second: #356b7d;
-  --fondo: #b8d3d8;
-  --tercero: #e8f0f2;
-  --texto: #1d2b30;
-  --textodos: #f5f7f7;
-  --titulo: "Syne", serif;
-  --Subtitulo: "Raleway", sans-serif;
+  --papel: #f2f7f6;
+  --papel-2: #e2ece9;
+  --tinta: #0b1c26;
+  --mar: #04222f;
+  --mar-2: #0a3547;
+  --acento: #0ea5e9;
+  --acento-oscuro: #0284c7;
+  --suave: #54707c;
+  --claro: #9cc3d1;
+  --serif: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 body {
-  background: linear-gradient(360deg, #1d2b30, #173b4d, #b8d3d8);
+  margin: 0;
+  background-color: var(--papel);
+  color: var(--tinta);
+  font-family: var(--sans);
+  font-size: 17px;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+.cabecera {
+  background-color: var(--mar);
+  color: var(--papel);
+  position: relative;
+  padding-bottom: 60px;
 }
 
 header {
@@ -29,28 +52,99 @@ header {
 
 nav {
   display: flex;
-  flex-direction: row;
-  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 22px 0;
+}
 
-  top: 0;
-  width: 100%;
-  z-index: 9999;
+.marca {
+  font-family: var(--serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  text-decoration: 700;
+}
+
+.marca span {
+  font-family: italic;
+  font-weight: 400;
+  color: #9cc3d1;
 }
 
 nav ul {
-  display: flex;
-  gap: 3rem;
-}
-
-nav li {
   list-style: none;
+  display: flex;
+  gap: 26px;
+  margin: 0;
+  padding: 0;
 }
 
-nav a {
+nav ul a {
   text-decoration: none;
-  color: black;
-  font-family: var(--titulo);
-  color: var(--textodos);
+  opacity: .85;
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+}
+
+nav ul a:hover {
+  opacity: 1;
+  border-color: var(--acento);
+}
+
+.hero {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 50px 0 70px;
+  background-color: var(--suave);
+}
+
+.sobretitulo {
+  font-size: .8rem;
+  text-transform: uppercase;
+  letter-spacing: .16em;
+  color: #9cc3d1;
+  margin: 0 0 18px;
+}
+
+.hero h1 {
+  font-family: var(--serif);
+  font-weight: 600;
+  margin: 0 0 22px;
+}
+
+.hero-bajada {
+  max-width: 34em;
+  color: var(--mar-2);
+  margin: 0 0 30px;
+}
+
+.boton {
+  display: inline-block;
+  background: var(--acento);
+  color: var(--papel);
+  text-decoration: none;
+  padding: 13px 28px;
+  border-radius: 4rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+}
+
+.boton:hover {
+  background: var(--acento-oscuro);
+}
+
+.hero-imagen {
+  background-color: var(--mar);
+  border-radius: 4rem;
+  padding: 50px 34px 40px;
+}
+
+.hero-imagen img {
+  width: 100%;
+  border-radius: 4rem;
 }
 
 #arriba {
@@ -511,7 +605,7 @@ form ul li {
   margin-top: 20px;
 }
 
-.preguntas-respuestas{
+.preguntas-respuestas {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -520,7 +614,7 @@ form ul li {
   font-size: 1.5;
 }
 
-.titulo-preguntas{
+.titulo-preguntas {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -531,7 +625,7 @@ form ul li {
   padding: 3.5rem;
 }
 
-.preguntas-contenedor{
+.preguntas-contenedor {
   width: 50%;
   align-items: center;
   justify-content: center;
@@ -541,8 +635,8 @@ form ul li {
   padding: 3.5rem;
 }
 
-.preguntas-contenedor details{
-   background: rgba(200, 223, 219, 0.18);
+.preguntas-contenedor details {
+  background: rgba(200, 223, 219, 0.18);
   border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 15px;
   width: 100%;
@@ -554,11 +648,11 @@ form ul li {
   align-items: center;
 }
 
-.preguntas-contenedor details:hover{
+.preguntas-contenedor details:hover {
   background: rgba(102, 163, 192, 0.3);
 }
 
-.preguntas-contenedor details summary{
+.preguntas-contenedor details summary {
   font-size: 1rem;
   font-family: var(--Subtitulo);
   width: 80%;
@@ -570,15 +664,16 @@ form ul li {
   color: var(--textodos);
 }
 
-.preguntas-contenedor .respuesta{
+.preguntas-contenedor .respuesta {
   margin-top: 1rem;
   color: var(--tercero);
   line-height: 1.8;
   text-align: center;
-   border-top: 1px solid rgba(255, 255, 255, 0.3);
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
   font-family: var(--Subtitulo);
 
 }
+
 @media screen and (max-width: 768px) {
   nav ul {
     font-size: 0.85rem;
