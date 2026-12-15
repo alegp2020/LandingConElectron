@@ -239,3 +239,7 @@ grid-template-columns: repeat(4,1fr);
   margin:0;
   padding: 0;
 }
+
+.boton-formualrio{
+  border:none;
+}
