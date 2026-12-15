@@ -1,14 +1,77 @@
-
 :root {
-  --papel: #f2f7f6;
-  --papel-2: #e2ece9;
-  --tinta: #0b1c26;
-  --mar: #04222f;
-  --mar-2: #0a3547;
-  --acento: #0ea5e9;
-  --acento-oscuro: #0284c7;
-  --suave: #54707c;
-  --claro: #9cc3d1;
-  --serif: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --fondo: #10272d;
+  --bloque: #18363e;
+  --tarjeta: #20434a;
+  --texto: #edf2ef;
+  --suave: #bdccca;
+  --acento: #70bdb2;
+  --borde: #34545a;
+}
+
+body {
+  margin: 0;
+  background-color: var(--fondo);
+  color: var(--texto);
+  font-size: 16px;
+  font-family: 'Raleway',sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+.cabecera{
+  background: #0a2026;
+}
+nav{
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.marca{
+  color: var(--texto);
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.marca span{
+  color: var(--acento);
+  font-weight: 400;
+}
+
+nav ul{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li a{
+  color: var(--suave);
+  text-decoration: none;
+}
+
+nav li a:hover{
+  color:var(--acento);
+}
+
+.hero{
+  margin: auto;
+  padding: 64px 0 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
 }
