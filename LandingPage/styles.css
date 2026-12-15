@@ -202,3 +202,40 @@ h1{
   background-color: var(--fondo);
   color: var(--acento);
 }
+
+.vida-grid{
+  display: grid;
+  gap: 48px;
+  align-items: center;
+  grid-template-columns: 2fr 1fr;
+}
+
+.ecotipos-grid{
+display: grid;
+grid-template-columns: repeat(4,1fr);
+  gap: 20px;
+}
+
+.tipo{
+  padding: 20px;
+  border-radius: 15px;
+  background-color: var(--fondo);
+  border: 1px solid var(--borde);
+}
+
+.tipo img{
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom:15px
+}
+
+.tipo p{
+  color: var(--suave);
+}
+
+.datos{
+  display: grid;
+  gap: 8px;
+  margin:0;
+  padding: 0;
+}
