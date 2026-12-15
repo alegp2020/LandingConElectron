@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" role="img" aria-label="Autobús urbano">
+<rect x="2" y="4" width="476" height="108" rx="14" fill="#c9503a"/>
+<rect x="2" y="84" width="476" height="12" fill="#a63f2c"/>
+<rect x="18" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="72" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="126" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="180" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="234" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="288" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="342" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/><rect x="396" y="18" width="42" height="38" rx="4" fill="#dfe9ee"/>
+<rect x="446" y="18" width="24" height="60" rx="4" fill="#dfe9ee"/>
+<circle cx="86" cy="112" r="17" fill="#1b1b1b"/><circle cx="86" cy="112" r="7" fill="#999"/>
+<circle cx="372" cy="112" r="17" fill="#1b1b1b"/><circle cx="372" cy="112" r="7" fill="#999"/>
+</svg>
