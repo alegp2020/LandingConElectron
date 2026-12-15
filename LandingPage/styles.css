@@ -133,6 +133,45 @@ h1{
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 14px 22px;
+  align-items: center;
 }
 
+.ficha-grid p{
+  color: var(--suave);
+}
 
+.ficha{
+  padding: 12px 24px;
+  border-radius: 10px;
+  line-height: 2rem;
+  background-color: var(--bloque);
+}
+
+.ficha div{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  padding: 10px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.ficha dt{
+  color: var(--suave);
+}
+
+.texto p,
+.dos-col p,
+.dos-columnas p{
+  color: var(--suave);
+}
+.seccion img{
+  border-radius: 2rem;
+}
+
+.datos li{
+  padding: 5px;
+  border-radius: 4px;
+  background: var(--tarjeta);
+  color: var(--acento);
+  list-style: none;
+}
