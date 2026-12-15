@@ -30,8 +30,8 @@ a {
 }
 
 nav {
-  min-height: 76px;
-  margin: auto;
+  min-height: 80px;
+  margin: 20px;
   display: flex;
   align-items: center;
   justify-content: space-between;
