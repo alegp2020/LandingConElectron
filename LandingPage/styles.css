@@ -102,3 +102,37 @@ h1{
   text-decoration: none;
   font-weight: 700;
 }
+
+.boton:hover{
+  background-color: var(--suave);
+}
+.seccion{
+  padding: 72px;
+  background-color: var(--bloque);
+}
+
+.seccion h2{
+  margin: 0 0 18px;
+  font-size: 2rem;
+}
+
+.seccion h3{
+  margin: 0 0 10px;
+}
+
+.num{
+  color: var(--acento);
+  font-weight: bold;
+}
+
+.contenedor{
+  width: 100%;
+  margin: auto;
+}
+.ficha-grid {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 14px 22px;
+}
+
+
